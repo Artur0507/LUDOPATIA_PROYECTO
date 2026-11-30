@@ -1,0 +1,9 @@
+google-genai
+streamlit
+requests
+pandas
+numpy
+scipy
+scikit-learn
+python-dotenv
+pytest
