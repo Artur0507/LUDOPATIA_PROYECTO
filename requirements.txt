@@ -1,9 +1,9 @@
-google-genai
 streamlit
 requests
+python-dotenv
 pandas
 numpy
 scipy
 scikit-learn
-python-dotenv
+google-genai
 pytest
