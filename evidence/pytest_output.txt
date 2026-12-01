@@ -1,0 +1,15 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.8, pytest-9.2.0, pluggy-1.7.0 -- C:\ludopatia\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\ludopatia
+plugins: anyio-4.16.0
+collecting ... collected 6 items
+
+tests/test_project.py::test_probabilities_sum_and_range PASSED           [ 16%]
+tests/test_project.py::test_missing_data_uses_league_averages_without_fixed_40_30_30 PASSED [ 33%]
+tests/test_project.py::test_repository_store_query_and_round_order PASSED [ 50%]
+tests/test_project.py::test_api_clients_handle_connection_and_invalid_responses PASSED [ 66%]
+tests/test_project.py::test_agents_communication_and_llm_validation PASSED [ 83%]
+tests/test_project.py::test_no_data_leakage_before_match_date PASSED     [100%]
+
+============================== 6 passed in 2.80s ==============================

@@ -1,0 +1,7 @@
+API-Football PL teams (season 2024): 20
+Sample team: Manchester United | Stadium: Old Trafford | City: Manchester
+SQLite Premier League completed: 880 | upcoming: 260
+Backtest metrics: {'train_matches': 704, 'test_matches': 176, 'accuracy': 47.73, 'log_loss': 1.0519, 'brier_score': 0.6305}
+Sample match: Coventry City FC vs Ipswich Town FC (Jornada 13)
+Probabilities: {'home_win': 51.0, 'draw': 20.2, 'away_win': 28.8, 'expected_home_goals': 2.25, 'expected_away_goals': 1.68, 'confidence': 'Media', 'insufficient_data': False, 'method': 'Distribución de Poisson ponderada'}
+Explanation: Con base en el modelo Distribución de Poisson ponderada, Coventry City FC registra 51.0% de probabilidad de victoria, el empate 20.2% y Ipswich Town FC 28.8% (Confianza: Media). Nota: son estimaciones estadísticas y no incluyen lesiones, alineaciones ni xG.
